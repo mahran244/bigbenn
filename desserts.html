@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Ben Café - Desserts</title>
+    <meta name="description" content="Menu digital du Big Ben Cafe - pizzas, pates, viandes, poissons, sandwiches, cafes et desserts.">
+    <meta name="theme-color" content="#1B2951">
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap">
+
+    <!-- Tailwind CSS + charte graphique du cafe -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.setup.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-container" role="navigation" aria-label="Menu principal">
+        <div class="nav-wrapper">
+            <div class="nav-header">
+                <a href="index.html" class="logo" aria-label="Big Ben Café - Accueil">Big Ben Café</a>
+                <button class="menu-toggle" onclick="toggleMenu()" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li role="none"><a href="index.html" onclick="closeMenu()" role="menuitem">Accueil</a></li>
+                    <li role="none"><a href="pizza-pasta.html" onclick="closeMenu()" role="menuitem">Pizza & Pâtes</a></li>
+                    <li role="none"><a href="viandes-poissons.html" onclick="closeMenu()" role="menuitem">Viandes & Poissons</a></li>
+                    <li role="none"><a href="sandwiches.html" onclick="closeMenu()" role="menuitem">Sandwiches</a></li>
+                    <li role="none"><a href="cafe-boissons.html" onclick="closeMenu()" role="menuitem">Café & Boissons</a></li>
+                    <li role="none"><a href="desserts.html" onclick="closeMenu()" role="menuitem">Desserts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Desserts</h1>
+            <p class="subtitle">Nos douceurs pour terminer votre repas</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="menu-grid">
+            <!-- Section Crêpes & Gaufres -->
+            <section class="menu-section">
+                <div class="section-media">
+                    <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=1000&q=70"
+                         alt="Gaufres et crêpes gourmandes" loading="lazy" decoding="async" width="1000" height="429">
+                </div>
+                <h2 class="section-title">CRÊPES & GAUFRES</h2>
+                
+                <h3 class="section-subtitle">CRÊPE SUCRÉE</h3>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Chocolat</div></div><div class="item-price">8.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Nutella</div></div><div class="item-price">12.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Morjene</div></div><div class="item-price">13.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe 3 chocolat</div></div><div class="item-price">12.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Nutella fruit sec</div></div><div class="item-price">13.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Morjene fruit sec</div></div><div class="item-price">14.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">crêpe Big ben</div></div><div class="item-price">15.500</div></div>
+                
+                <h3 class="section-subtitle">GAUFRE</h3>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre Chocolat</div></div><div class="item-price">8.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre Nutella</div></div><div class="item-price">12.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre Morjene</div></div><div class="item-price">13.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre 3 chocolat</div></div><div class="item-price">12.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre Nutella fruits sec</div></div><div class="item-price">13.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre Morjen fruits sec</div></div><div class="item-price">14.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Gaufre BIG BEN</div></div><div class="item-price">15.500</div></div>
+            </section>
+
+            <!-- Section Desserts Spéciaux -->
+            <section class="menu-section">
+                <div class="section-media">
+                    <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=1000&q=70"
+                         alt="Milkshake et desserts spéciaux" loading="lazy" decoding="async" width="1000" height="429">
+                </div>
+                <h2 class="section-title">DESSERTS SPÉCIAUX</h2>
+                
+                <h3 class="section-subtitle">FRAPPUCCINO</h3>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Chocolat</div></div><div class="item-price">12.600</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Oreo</div></div><div class="item-price">13.800</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Speculoos</div></div><div class="item-price">13.800</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Nutella</div></div><div class="item-price">13.800</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Snickers</div></div><div class="item-price">13.800</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">BIG BEN</div></div><div class="item-price">16.000</div></div>
+                
+                <h3 class="section-subtitle">MILKSHAKE</h3>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Chocolat</div></div><div class="item-price">12.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Oreo</div></div><div class="item-price">13.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Nutella</div></div><div class="item-price">14.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">BIG BEN</div></div><div class="item-price">16.500</div></div>
+                
+                <h3 class="section-subtitle">SAN SEBASTIAN</h3>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Chocolat (fruit sec)</div></div><div class="item-price">11.000</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Nutella (fruit sec)</div></div><div class="item-price">13.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Spéculoos (fruit sec)</div></div><div class="item-price">14.500</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Snickers (fruit sec)</div></div><div class="item-price">14.900</div></div>
+                <div class="menu-item"><div class="item-info"><div class="item-name">Ferrero rocher (fruit sec)</div></div><div class="item-price">15.900</div></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>Big Ben Café</h3>
+            <p class="hours">Ouvert tous les jours de 8h00 à 23h00</p>
+            <div class="contact-info">
+                <div class="contact-item">📞 +216 XX XXX XXX</div>
+                <div class="contact-item">📍 Adresse du restaurant</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
